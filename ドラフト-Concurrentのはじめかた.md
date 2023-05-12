@@ -1,5 +1,5 @@
 # Concurrent - One World, Innumerable Societies.
-
+**※　これはドラフトです。ここに書いてあることは、現状のビルドだと半分くらいしかまだできません。**
 ### 世界は一つ
 
 Concurrentを始めるのに、所属するコミュニティを選ぶ必要はありません。
